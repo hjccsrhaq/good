@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>高铁火车票查车次第三方 SDK 清单</title><style>html{color-scheme:light;background:#f3f6fb;color:#183149}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif;font-size:15px;line-height:1.75}main{max-width:850px;box-sizing:border-box;margin:22px auto;background:#fff;border:1px solid #dce6f2;border-radius:18px;padding:30px 38px}.document{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:0}a{color:#1764c1;text-decoration:underline}@media(max-width:600px){main{margin:0;border:0;border-radius:0;padding:20px}}</style></head><body><main><div class="document">高铁火车票查车次第三方 SDK 清单
+
+适用应用　高铁火车票查车次
+运营主体　杭州鹈安科技有限公司
+应用包名　com.tian.hcpchacc
+备案编号　浙ICP备2026052256号-4A
+适用版本　1.0.4（版本号 5）
+版本更新日期　2026年12月31日
+版本生效日期　2026年12月31日
+
+第三方 SDK 清单（仅适用于华为、荣耀、OPPO 接入版）
+
+本应用的核心出行记录与计算在本机处理。您主动同意隐私政策后，广告及统计服务才启动。以下按各 SDK 独立列明名称、开发者、包名、使用目的、收集信息范围、采集方式和隐私政策链接。其实际处理范围受到应用所集成的版本、配置、Android 系统权限与设备环境的限制。当前应用未声明定位、电话状态、全部文件访问和全部应用查询权限，不主动将您填写的行程、车次、备注、预算、清单等业务记录作为第三方 SDK 参数发送。使用场景、字段及频率以实际功能与供应商的官方说明为准。以下描述包含供应商公示的可能处理项，不代表每项都由本应用实际启用。
+
+1. SDK名称：友盟+移动统计SDK
+开发者：友盟同欣（北京）科技有限公司
+包名：com.umeng.analytics（含 com.umeng.commonsdk 相关组件）
+组件版本：common 10.0.1、asms 1.8.7.2
+使用目的：统计应用启动、访问次数、活跃设备、使用会话，进行产品运营分析、故障诊断与安全保障。
+收集信息范围：设备品牌型号、操作系统、屏幕和网络状态、IP地址、Android ID、OAID、GUID、GAID等系统允许的标识，应用名称、包名、版本、分发渠道、启动/会话/崩溃或性能数据。
+采集方式及场景：用户同意后，SDK直接通过系统接口采集或记录使用会话。本应用在友盟初始化前关闭 IMEI、IMSI、ICCID、Wi-Fi MAC 地址、可选应用列表及安装来源采集开关。这些应用侧开关仅作用于友盟。
+SDK隐私政策链接：
+<a href="https://www.umeng.com/page/policy">https://www.umeng.com/page/policy</a>
+
+2. SDK名称：穿山甲广告SDK
+开发者：北京巨量引擎网络技术有限公司
+包名：com.bytedance.sdk.openadsdk
+组件版本：7.8.1.4（聚合组件）
+使用目的：广告请求、展示、监测归因、广告效果分析、反作弊和服务安全。
+收集信息范围：可用设备标识（Android ID、OAID和适用设备的GAID）、设备品牌型号、系统版本、屏幕密度与分辨率、语言时区、CPU及可用空间、运营商及SIM卡网络参数、IP地址、Wi-Fi及网络状态、应用名称包名版本和进程状态、广告曝光点击转化、崩溃性能信息；交互广告可能涉及加速度计、陀螺仪等传感器信息。位置、应用列表等属于供应商可选字段，受权限和配置限制。
+采集方式及场景：通过SDK接口，在用户同意后广告请求与交互、归因或安全诊断期间采集。
+SDK隐私政策链接：
+<a href="https://www.csjplatform.com/privacy">https://www.csjplatform.com/privacy</a>
+相关组件：穿山甲融合 SDK（GroMore），用于广告聚合调度；说明链接：
+<a href="https://www.csjplatform.com/terms/gromoresdk-privacy">https://www.csjplatform.com/terms/gromoresdk-privacy</a>
+
+3. SDK名称：优量汇 Android SDK
+开发者：深圳市腾讯计算机系统有限公司
+包名：com.qq.e
+组件版本：4.701.1571
+使用目的：展示广告、计量转化、广告效果分析、防作弊及服务安全。
+收集信息范围：设备品牌型号、系统版本和屏幕等设备属性、可用设备标识（OAID、Android ID 等）、IP地址、网络连接及运营商信息、应用包名与版本、应用运行状态、广告展示点击转化及诊断日志；交互广告可能涉及传感器信息。厂商列明的可选定位及其他字段受本应用权限与SDK配置限制。
+采集方式及场景：用户同意后，SDK通过系统接口或广告交互采集，在广告请求、展示及安全诊断时处理。
+SDK隐私政策链接：
+<a href="https://e.qq.com/dev/help_detail.html?cid=2005&amp;pid=5983">https://e.qq.com/dev/help_detail.html?cid=2005&amp;pid=5983</a>
+补充说明链接：
+<a href="https://qzs.gdtimg.com/union/res/union_cdn/page/dev_rules/ylh_sdk_privacy_statement.html">https://qzs.gdtimg.com/union/res/union_cdn/page/dev_rules/ylh_sdk_privacy_statement.html</a>
+
+4. SDK名称：快手联盟（Android）
+开发者：北京快手科技有限公司
+包名：com.kwad.sdk
+组件版本：5.7.20.1
+使用目的：广告投放、广告监测归因、广告统计、反作弊。
+收集信息范围：设备品牌型号、软件系统版本、屏幕密度分辨率、CPU及存储空间、语言时区、运营商与网络状态、IP地址、Android ID、OAID等可用标识、应用信息、广告互动、传感器及SIM卡激活信息。厂商可选字段（IMEI、IMSI、MAC、位置及安装列表等）受本应用权限和SDK配置限制。
+采集方式及场景：获得用户同意后，SDK读取系统接口，在广告请求、展示、互动及诊断时采集。
+SDK隐私政策链接：
+<a href="https://u.kuaishou.com/home/help/detail/1337/1425">https://u.kuaishou.com/home/help/detail/1337/1425</a>
+补充合规说明：
+<a href="https://u.kuaishou.com/home/help/detail/1337/1220">https://u.kuaishou.com/home/help/detail/1337/1220</a>
+
+5. SDK名称：抖音SDK（安卓版）
+开发者：北京微播视界科技有限公司
+包名：com.bytedance.android.dy.sdk
+使用目的：作为穿山甲广告 SDK 内的插件桥接组件，在相关广告内容与插件服务实际调用时辅助内容展示、交互及运行安全。本应用核心功能无需抖音登录或授权。
+收集信息范围：相关服务供应方公示的设备品牌型号、Android ID、OAID、系统版本、CPU和屏幕信息、国家/地区、运营商及网络参数、IP地址、应用版本渠道及包名、加速度等传感器及服务诊断、内容浏览点击记录可能随广告插件服务实际启用而处理。本应用不主动请求您的抖音头像、昵称、手机号或抖音账号信息；供应商的独立抖音登录及发布服务仅适用于对应功能实际启用并获得相关授权的场景。
+采集方式及场景：在用户同意并实际使用相关广告插件内容或服务时，由相应组件读取系统接口或记录交互。供应方官方新版政策记载北京微播视界科技有限公司现名为北京抖音科技有限公司。
+SDK隐私政策链接：
+<a href="https://developer.open-douyin.com/docs/resource/zh-CN/dop/operation-standard/service-protocol/douyinsdk_pingtaiyinsizhengce">https://developer.open-douyin.com/docs/resource/zh-CN/dop/operation-standard/service-protocol/douyinsdk_pingtaiyinsizhengce</a>
+补充官方新版说明：
+<a href="https://developer.open-douyin.com/docs/resource/zh-CN/dop/operation-standard/service-protocol/douyin-sdk-privacy-policy">https://developer.open-douyin.com/docs/resource/zh-CN/dop/operation-standard/service-protocol/douyin-sdk-privacy-policy</a>
+
+6. SDK名称：百度oCPX转化追踪SDK
+开发者：北京百度网讯科技有限公司
+包名：com.baidu.mobads
+使用目的：广告转化监测、广告归因、广告效果优化与转化数据上报诊断。
+收集信息范围：设备品牌型号、系统及版本、屏幕大小分辨率、信号强度、IP地址、运营商及SIM卡信息、设备重启时间与系统更新时间、Android ID、OAID等可用标识、网络状态、应用包名与签名、版本、前后台状态、运行进程、日志、广告点击及激活/留存等转化信息。涉及跳转或分享服务的供应商说明中列有剪贴板口令、链接等场景信息，具体取决于该服务是否启动；本应用不向该SDK主动提供行程导入的剪贴板文本。
+采集方式及场景：用户同意后，在对应广告服务实际启用时由SDK直接读取系统接口、进行转化监测和日志记录。
+SDK隐私政策链接：
+<a href="https://ocpx-devcenter.bj.bcebos.com/%E5%BA%94%E7%94%A8SDK%E8%B5%84%E6%BA%90/%E3%80%90%E7%99%BE%E5%BA%A6oCPX%E8%BD%AC%E5%8C%96%E8%BF%BD%E8%B8%AASDK%E3%80%91%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96%2020250303.pdf?authorization=bce-auth-v1/e2ea496b5e7f4e20bd0e5d1ce5533588/2025-03-03T03%3A24%3A50Z/-1/host/f51f435fb61f7078188b3f185fcbffa4f08b54840da573f0050f6c90ce7dcb70">https://ocpx-devcenter.bj.bcebos.com/%E5%BA%94%E7%94%A8SDK%E8%B5%84%E6%BA%90/%E3%80%90%E7%99%BE%E5%BA%A6oCPX%E8%BD%AC%E5%8C%96%E8%BF%BD%E8%B8%AASDK%E3%80%91%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96%2020250303.pdf?authorization=bce-auth-v1/e2ea496b5e7f4e20bd0e5d1ce5533588/2025-03-03T03%3A24%3A50Z/-1/host/f51f435fb61f7078188b3f185fcbffa4f08b54840da573f0050f6c90ce7dcb70</a>
+
+7. SDK名称：百度移动广告SDK
+开发者：北京百度网讯科技有限公司
+包名：com.baidu.mobads.proxy（并涉及 com.baidu.mobads）
+组件版本：9.4603
+使用目的：广告投放、展示和监测、效果归因、反作弊和稳定性诊断。
+收集信息范围：设备品牌型号、系统版本、分辨率、屏幕信息、运营商及SIM卡网络参数、Android ID、OAID等可用标识、网络状态和IP地址、应用包名签名与版本、进程与运行状态、广告互动记录及崩溃性能数据；交互广告可能处理传感器数据，位置等可选字段受权限及配置限制。
+采集方式及场景：用户同意后，在广告请求和展示互动时由 SDK 直接采集或记录。
+SDK隐私政策链接：
+<a href="https://union.baidu.com/bqt/#/legal/policies">https://union.baidu.com/bqt/#/legal/policies</a>
+
+8. SDK名称：Sigmob Android SDK
+开发者：北京创智汇聚科技股份有限公司
+包名：com.sigmob.sdk（相关组件包名前缀 com.sigmob、com.czhj）
+实际集成版本：4.25.82，配套 common 2.1.0。
+使用目的：广告请求与展示、广告主归因、防作弊及投放效果分析。
+收集信息范围：设备品牌型号名称、系统版本与更新时间、屏幕宽高分辨率、语言时区国家代码、电池和存储空间、网络状态/IP地址/运营商、Android ID、OAID、GAID等系统允许的设备标识、系统启动时间、应用包名版本、广告曝光点击及诊断记录，交互广告可能处理传感器信息。供应商公示的IMEI、MAC、SSID/BSSID、应用列表、地理位置等字段受本应用实际权限和SDK配置限制。
+采集方式及场景：用户同意后，在对应广告服务实际开启、请求与交互时由SDK直接读取系统接口或记录。
+SDK隐私政策链接：
+<a href="https://doc.sigmob.com/sigmob/140/">https://doc.sigmob.com/sigmob/140/</a>
+
+9. SDK名称：鲸鸿动能SDK
+开发者：华为软件技术有限公司
+包名：com.huawei.hms.ads
+使用目的：本应用所含该组件用于支持华为设备广告标识接口相关能力，辅助广告归因、计量及反作弊。
+收集信息范围：本应用所含为设备标识适配组件（identifier），可能处理设备品牌、设备型号、系统版本、可用OAID、标识服务状态等相关信息。供应商完整广告 SDK 的其它字段只适用于其相应功能被启用的情形。
+采集方式及场景：获得用户同意后，设备标识适配服务调用厂商开放的系统接口。
+SDK隐私政策链接：
+<a href="https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582">https://developer.huawei.com/consumer/cn/doc/HMSCore-Guides/whale-hong-kinetic-energy-sdk-privacy-statement-0000001658283582</a>
+
+10. SDK名称：设备广告标识适配（Android_CN_OAID）
+包名：com.github.gzuliyujiang.oaid
+开发者：Android_CN_OAID 项目维护者及对应厂商标识服务提供方。
+使用目的：支持匿名广告标识适配、广告效果统计和设备去重。
+收集信息范围：可用OAID、厂商/型号、系统版本等适配信息。用户同意后，在支持的系统中调用适配接口。
+说明链接：
+<a href="https://github.com/gzu-liyujiang/Android_CN_OAID">https://github.com/gzu-liyujiang/Android_CN_OAID</a>
+适配荣耀广告标识组件的说明：
+<a href="https://developer.honor.com/cn/kitdoc?category=%E5%9F%BA%E7%A1%80%E6%9C%8D%E5%8A%A1&amp;docId=privacy.md&amp;kitId=11030&amp;navigation=guides">https://developer.honor.com/cn/kitdoc?category=%E5%9F%BA%E7%A1%80%E6%9C%8D%E5%8A%A1&amp;docId=privacy.md&amp;kitId=11030&amp;navigation=guides</a>
+
+11. SDK名称：SuperCore 2.1.2
+使用目的：启动配置、渠道识别、广告组件调度和运行维护。
+收集信息范围：应用包名、版本、渠道、设备与系统信息、可用设备标识、网络状态和IP地址、运行与诊断日志。
+采集方式及场景：用户同意后，在启动和提供对应广告服务时，由组件读取系统接口并获取服务配置。
+供应方完整主体及独立隐私文件信息暂待供应方明确；关于该供应方及数据处理问题，可通过本应用运营者的隐私邮箱查询。
+hanbing@yeyukj.com
+
+以下为审核报告指出的额外识别项。当前提交版本的主程序未直接集成、配置或调用高德地图和定位服务，也不申请定位权限；这三个前缀未出现在APK主DEX及内嵌百度、腾讯广告插件的DEX中。若广告服务提供方通过独立广告页面或运行时组件提供相关服务，其具体数据处理由对应实际服务决定。下列为审核报告对应的组件名称、开发者及官方说明，列出供应商公示的对应功能和数据范围供核对，并不代表本应用主功能实际使用这些服务。
+
+12. SDK名称：地图SDK
+开发者：北京高德图强科技有限公司
+包名：com.amap.api.maps
+使用目的：供应商提供地图展示功能；本应用主程序未使用。
+收集信息范围（供应商公示）：可能涉及设备品牌型号、系统版本、运营商及网络信号、屏幕分辨率、应用名称版本、配置允许的OAID、传感器及经纬度。仅在实际启用地图服务时涉及相应采集，当前主程序不调用。
+SDK隐私政策链接：
+<a href="https://lbs.amap.com/pages/privacy/">https://lbs.amap.com/pages/privacy/</a>
+
+13. SDK名称：定位SDK
+开发者：北京高德图强科技有限公司
+包名：com.amap.api.location
+使用目的：供应商提供定位服务；本应用主程序未使用。
+收集信息范围（供应商公示）：可能涉及位置（经纬度）、IP与网络信号、Wi-Fi/基站参数、设备品牌型号与系统信息、配置允许的OAID、传感器及应用信息；实际字段取决于服务是否调用、权限及配置。当前主程序不调用定位、不申请定位权限。
+SDK隐私政策链接：
+<a href="https://lbs.amap.com/pages/privacy/">https://lbs.amap.com/pages/privacy/</a>
+
+14. SDK名称：轻量版地图SDK
+开发者：北京高德图强科技有限公司
+包名：com.amap.api.maps.utils
+使用目的：供应商提供轻量地图展示；本应用主程序未使用。
+收集信息范围（供应商公示）：可能涉及应用名称版本、设备品牌型号、系统和运营商信息、屏幕分辨率、网络信号、配置允许的OAID、方向/加速度等传感器、可选经纬度。当前主程序不调用该服务。
+SDK隐私政策链接：
+<a href="https://lbs.amap.com/pages/privacy/">https://lbs.amap.com/pages/privacy/</a>
+
+15. 组件名称：Tesseract4Android 离线文字识别组件
+开发者：Adaptech（Tesseract4Android 项目）、Tesseract OCR 开源项目
+组件版本：Tesseract4Android 4.9.0；tessdata_fast 中英文识别模型 4.1.0
+包名：com.googlecode.tesseract.android、com.googlecode.leptonica.android
+使用目的：将您主动选中的车票或行程截图识别为文字，以便提取并由您确认车次、站点、日期、时间、座席和票价等行程字段。
+处理信息范围及方式：仅在您主动选择图片后，通过本机识别引擎临时处理该图片与识别结果。业务组件使用随安装包提供的模型，不调用网络识别服务，不向组件开发者发送图片或文字，不索取设备标识、相机、位置或全量相册权限。您确认保存后，仅相应行程资料存放于应用私有空间。
+组件官方说明及授权信息：
+<a href="https://github.com/adaptech-cz/Tesseract4Android">https://github.com/adaptech-cz/Tesseract4Android</a>
+<a href="https://github.com/tesseract-ocr/tesseract">https://github.com/tesseract-ocr/tesseract</a>
+
+公开查阅地址
+<a href="https://hjccsrhaq.github.io/good/railtrip/v1.0.4/sdk/sdk-list.html">https://hjccsrhaq.github.io/good/railtrip/v1.0.4/sdk/sdk-list.html</a>
+</div></main></body></html>
